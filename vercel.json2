@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "functions": {
+    "api/check.js": {
+      "maxDuration": 30
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/check",
+      "schedule": "17 * * * *"
+    }
+  ]
+}
